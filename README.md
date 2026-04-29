@@ -34,6 +34,13 @@ quant-dashboard/
 └── README.md           # Setup guide
 ```
 
+<img width="3360" height="1810" alt="image" src="https://github.com/user-attachments/assets/7396ad8c-977e-4699-8d9e-f17e76a45ec0" />
+
+
+
+
+
+
 ## 🚀 Quick Start
 
 ### Prerequisites
